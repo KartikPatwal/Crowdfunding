@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "My Simple Chrome Extension",
+  "version": "1.0",
+  "description": "A simple beginner Chrome extension.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
+
