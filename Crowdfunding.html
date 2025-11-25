@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crowdfunding Website</title>
+<style>
+    body {
+        font-family: Arial;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #4CAF50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 30px;
+        font-weight: bold;
+    }
+    .container {
+        width: 90%;
+        margin: auto;
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+        margin: 0;
+        margin-bottom: 10px;
+    }
+    .progress-bar {
+        width: 100%;
+        background: #ddd;
+        height: 20px;
+        border-radius: 20px;
+        margin: 10px 0;
+    }
+    .progress {
+        height: 100%;
+        width: 50%; 
+        background: #4CAF50;
+        border-radius: 20px;
+    }
+    button {
+        padding: 10px;
+        width: 100%;
+        background: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #45a049;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    Crowdfunding Website
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Save the Ocean</h3>
+        <p><b>Goal:</b> ₹50,000</p>
+        <p><b>Raised:</b> ₹25,000</p>
+        <div class="progress-bar">
+            <div class="progress" style="width: 50%;"></div>
+        </div>
+        <button onclick="alert('Thank you for donating!')">Donate</button>
+    </div>
+
+    <div class="card">
+        <h3>Feed Homeless People</h3>
+        <p><b>Goal:</b> ₹1,00,000</p>
+        <p><b>Raised:</b> ₹40,000</p>
+        <div class="progress-bar">
+            <div class="progress" style="width: 40%;"></div>
+        </div>
+        <button onclick="alert('Thank you for donating!')">Donate</button>
+    </div>
+
+    <div class="card">
+        <h3>Plant 1000 Trees</h3>
+        <p><b>Goal:</b> ₹75,000</p>
+        <p><b>Raised:</b> ₹30,000</p>
+        <div class="progress-bar">
+            <div class="progress" style="width: 40%;"></div>
+        </div>
+        <button onclick="alert('Thank you for donating!')">Donate</button>
+    </div>
+
+</div>
+
+</body>
+</html>
